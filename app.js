@@ -45,6 +45,7 @@ return asignarNumeroSecreto();
     return numeroGenerado;
 }
 }
+}
 
 function datosDeEntrada(){
 asignarTextoElemento('h1','juego del numero secreto');
